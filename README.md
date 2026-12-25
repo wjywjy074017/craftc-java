@@ -12,8 +12,8 @@
 ## 下载安装
 
 - 下载页：<https://wjywjy074017.github.io/craftc-java/>
-- 安装包：CraftC-Java-0.5.8-Setup-x64.exe（196.8 MB）
-- SHA-256：`9e29f7870fc93bf79e193c41a6d2f5f41c7cd344b616f83b450174fb99d36584`
+- 安装包：CraftC-Java-0.5.9-Setup-x64.exe（196.8 MB）
+- SHA-256：`2edfaa151326547b071f6419df8d70bc1942958dc142e2a9951b647efa783681`
 - 发布页：<https://github.com/wjywjy074017/craftc-java/releases>
 
 ## 从源码构建
